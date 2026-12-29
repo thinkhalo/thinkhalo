@@ -4,9 +4,13 @@ I lead engineering teams and build software they use. My work spans enterprise A
 
 [Portfolio](https://abhichauhan.ai/) · [LinkedIn](https://www.linkedin.com/in/abhishekschauhan/) · [ThoughtHalo Labs](https://thoughthalo.com/) · [Email](mailto:abhi@abhichauhan.ai)
 
-## Open-source work
+## Public projects
 
 [Grok Catalyst Lab](https://github.com/thinkhalo/grok-catalyst-lab) checks the evidence behind AI-generated market research. I built it to answer two separate questions. Did the cited source actually say what the model claimed? How well did the prediction hold up afterward?
+
+[Agent Trace Audit](https://github.com/thinkhalo/agent-trace-audit) flags retries that might repeat an action. Its sample trace shows how a timeout followed by a successful retry can leave the original outcome unknown.
+
+[Flaky Test Lens](https://github.com/thinkhalo/flaky-test-lens) turns JUnit results into an offline report. The demo shows two tests with the same failure count and different histories. One keeps changing outcomes. The other recovers and stays green.
 
 ## Engineering case studies
 
