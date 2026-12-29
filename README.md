@@ -1,16 +1,19 @@
-## Hi there 👋
+# Abhishek Chauhan
 
-<!--
-**thinkhalo/thinkhalo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I lead engineering teams and build software they use. My work spans enterprise AI, developer tools and quality engineering. I’m particularly interested in what happens when an agent has incomplete information or stops in the middle of a task.
 
-Here are some ideas to get you started:
+[Portfolio](https://abhichauhan.ai/) · [LinkedIn](https://www.linkedin.com/in/abhishekschauhan/) · [ThoughtHalo Labs](https://thoughthalo.com/) · [Email](mailto:abhi@abhichauhan.ai)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open-source work
+
+[Grok Catalyst Lab](https://github.com/thinkhalo/grok-catalyst-lab) checks the evidence behind AI-generated market research. I built it to answer two separate questions. Did the cited source actually say what the model claimed? How well did the prediction hold up afterward?
+
+## Engineering case studies
+
+- [Enterprise AI test intelligence](https://abhichauhan.ai/#test-intelligence) explores how a team can spot missing scenarios by reading a feature request alongside the code and keeping engineers in control of publication.
+- [Code context for AI agents](https://abhichauhan.ai/#agent-infrastructure) describes how I helped agents follow changes across the repositories a team authorizes.
+- [CloudReplicator](https://abhichauhan.ai/#cloudreplicator) shows why I chose to preserve a second copy when a source file disappears.
+
+## Products
+
+I also build apps for everyday decisions. [AptFare](https://abhichauhan.ai/#aptfare) turns kitchen photos into a week of meals. [Squirreled Away](https://abhichauhan.ai/#squirreled-away) brings up the right shopping list when you reach the store.
