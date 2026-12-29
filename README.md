@@ -14,9 +14,9 @@ I lead engineering teams and build software they use. My work spans enterprise A
 
 ## Engineering case studies
 
-- [Enterprise AI test intelligence](https://abhichauhan.ai/#test-intelligence) explores how a team can spot missing scenarios by reading a feature request alongside the code and keeping engineers in control of publication.
-- [Code context for AI agents](https://abhichauhan.ai/#agent-infrastructure) describes how I helped agents follow changes across the repositories a team authorizes.
-- [CloudReplicator](https://abhichauhan.ai/#cloudreplicator) shows why I chose to preserve a second copy when a source file disappears.
+- [Enterprise AI test intelligence](https://abhichauhan.ai/case-studies/test-intelligence/) explores how a team can spot missing scenarios by reading a feature request alongside the code and keeping engineers in control of publication.
+- [Code context for AI agents](https://abhichauhan.ai/case-studies/agent-infrastructure/) describes how I helped agents follow changes across the repositories a team authorizes.
+- [CloudReplicator](https://abhichauhan.ai/case-studies/cloudreplicator/) shows why I chose to preserve a second copy when a source file disappears.
 
 ## Products
 
